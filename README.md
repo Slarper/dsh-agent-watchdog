@@ -292,4 +292,4 @@ dsh-agent-watchdog/
 
 ## License
 
-MIT © Slarper
+[AGPL-3.0](./LICENSE) © 2026 Slarper
