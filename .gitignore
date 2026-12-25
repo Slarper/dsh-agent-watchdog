@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+jspm_packages/
+.pnpm-store/
+
+# Package manager logs / caches
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.yarn/
+.pnpm/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+
+# Test / coverage output
+coverage/
+.nyc_output/
+test-results/
+*.lcov
+
+# Build / packaging artifacts
+dist/
+build/
+*.tgz
+*.tar.gz
+*.zip
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~

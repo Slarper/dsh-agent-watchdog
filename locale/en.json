@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Subagent timeout watchdog",
+    "description": "Times each subagent independently and notifies its direct parent once when the child has been silent past the configured limit."
+  }
+}
